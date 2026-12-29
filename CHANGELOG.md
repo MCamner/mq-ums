@@ -29,6 +29,12 @@
   unchanged. Lets mq-agent's `stack release --all --preflight` read the release
   verdict.
 
+### Fixed
+
+* `.mq/repo-contract.json` declares `release_mode: pull_request`. `main` requires
+  passing checks, for admins too, so the direct push that `direct` allowed would
+  be rejected after the release commit and tag already existed locally.
+
 ## [0.1.4] - 2026-05-24
 
 ### Added
